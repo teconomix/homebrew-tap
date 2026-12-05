@@ -1,10 +1,10 @@
-# Homebrew-Cask (Vorlage) – scripts/make-release.sh füllt 0.16.1/22197e67e96fa536e6749a904f84cd631a9731598f0c8e384d4d80a8afcfd289/https://transcriber.teconomix.net und legt das Ergebnis nach
+# Homebrew-Cask (Vorlage) – scripts/make-release.sh füllt 0.17/930573c6c79e6655bec834045c977e4af4b734026af306917fb337d6443befc4/https://transcriber.teconomix.net und legt das Ergebnis nach
 # dist/homebrew/local-transcriber.rb; von dort ins Tap-Repo github.com/teconomix/homebrew-tap (Casks/).
 # Der Cask lädt nur den versionierten Installer und führt ihn aus – der erledigt alles wie beim curl-Weg
 # (Prüfsummen, Python-Umgebung, Modelle, App in ~/Applications). brew upgrade = Installer erneut = Update.
 cask "local-transcriber" do
-  version "0.16.1"
-  sha256 "22197e67e96fa536e6749a904f84cd631a9731598f0c8e384d4d80a8afcfd289"
+  version "0.17"
+  sha256 "930573c6c79e6655bec834045c977e4af4b734026af306917fb337d6443befc4"
 
   url "https://transcriber.teconomix.net/download/#{version}/install.sh"
   name "Local Transcriber"
